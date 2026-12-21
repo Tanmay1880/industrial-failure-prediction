@@ -21,3 +21,6 @@ Thumbs.db
 *.pkl
 *.tmp
 *.log
+
+graphify-out/
+.graphifyignore
